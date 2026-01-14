@@ -26,14 +26,14 @@ A family-friendly mobile game where kids become “Trash Troopers,” learning t
 
 # Key mini-games (examples)
 
-# Sorting Conveyor (primary mechanic): Items move down a conveyor; drag-drop to correct bin. Timed for older ages; slower for young kids.
-# Rinse & Prep Station: Clean bottles/containers before placing in recycling. Teaches contamination.
-# Compost Garden: Add organic waste, watch compost turn into soil to grow virtual plants.
-# Hazard Handler: Identify batteries, bulbs, chemicals and route to special collection points.
-# E-Waste Puzzle: Disassemble a broken toy/gadget to retrieve reusable parts.
-# Trash Truck Route (strategic): Plan an efficient pickup route, choose correct bins; introduces logistics and optimization.
-# Memory Match / Quiz Time: Reinforce icons and categories with short quizzes and flashcards.
-# Reuse Workshop (crafting): Combine items to make DIY crafts, teaching reuse.
+* Sorting Conveyor (primary mechanic): Items move down a conveyor; drag-drop to correct bin. Timed for older ages; slower for young kids.
+* Rinse & Prep Station: Clean bottles/containers before placing in recycling. Teaches contamination.
+* Compost Garden: Add organic waste, watch compost turn into soil to grow virtual plants.
+* Hazard Handler: Identify batteries, bulbs, chemicals and route to special collection points.
+* E-Waste Puzzle: Disassemble a broken toy/gadget to retrieve reusable parts.
+* Trash Truck Route (strategic): Plan an efficient pickup route, choose correct bins; introduces logistics and optimization.
+* Memory Match / Quiz Time: Reinforce icons and categories with short quizzes and flashcards.
+* Reuse Workshop (crafting): Combine items to make DIY crafts, teaching reuse.
 
 
 # Progression & difficulty scaling
@@ -57,7 +57,7 @@ A family-friendly mobile game where kids become “Trash Troopers,” learning t
 * Animated feedback (sparkles, short celebratory animations) for correct actions; gentle corrective hints for mistakes.
 * Simple text + voice narration for ages 4–6; optional reading mode for older children.
 
-Accessibility & inclusion
+# Accessibility & inclusion
 
 * Voice instructions and audio cues for pre-readers and visually impaired.
 * Colorblind-safe palettes and shape-coded bins (not color-only).
