@@ -1,4 +1,4 @@
-# Elevator pitch. parikshit
+# Elevator pitch
 
 A family-friendly mobile game where kids become “Trash Troopers,” learning to sort waste, choose correct disposal methods, and reduce litter through playful mini-games, progressive challenges, and real-world missions. Age-adaptive difficulty makes it engaging from preschoolers to preteens.
 
