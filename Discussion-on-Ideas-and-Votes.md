@@ -62,7 +62,7 @@ Here is the all ideas which were discussed along with their votes. Highest voted
 	- still need to check how to get the licenses and can distribute to customer. 
 	**Status - Onhold.** Sirvesh will get more information on how this kind of buiseness works. 
 	
-Jaideep : 
+# Jaideep : 
  -Try & Buy -Idea is to send items to someone's house to try the stuff at home and then if he likes then he buys it. 
   Vote - 1 
 	
