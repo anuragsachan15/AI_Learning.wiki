@@ -1,4 +1,5 @@
 Here is the all ideas which were discussed along with their votes. Highest voted ideas are marked in Bold. 
+**Details about ideas are available at https://drive.google.com/drive/folders/1ovMfJ0LmDRCYu70abwQsqqOBy7UA_iKX**
 
 # Abhishek: 
  -Service to support senio citizens in Tier 1 & 2 Cities
